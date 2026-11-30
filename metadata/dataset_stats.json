@@ -1,27 +1,46 @@
 {
-  "generated_at": "2026-11-30T16:35:19.610Z",
-  "dataset_version": null,
+  "generated_at": "2026-11-30T17:06:52.943Z",
+  "dataset_version": "0.1",
   "sample": false,
   "totals": {
-    "records": 0,
-    "tamil_words": 0,
-    "tamil_sentences": 0,
-    "translations": 0,
+    "records": 500,
+    "tamil_words": 1910,
+    "tamil_sentences": 510,
+    "translations": 487,
     "conversations": 0,
     "stories": 0,
     "qa": 0,
-    "categories_covered": 0,
+    "categories_covered": 2,
     "dialects_covered": 0,
     "regions_covered": 0
   },
-  "by_category": {},
-  "by_dialect": {},
-  "by_region": {},
-  "by_script": {},
-  "by_register": {},
-  "by_content_type": {},
-  "growth": {},
-  "by_origin": {},
+  "by_category": {
+    "translation": 487,
+    "everyday_tamil": 500
+  },
+  "by_dialect": {
+    "unspecified": 500
+  },
+  "by_region": {
+    "none": 500
+  },
+  "by_script": {
+    "tamil": 499,
+    "mixed": 1
+  },
+  "by_register": {
+    "unknown": 500
+  },
+  "by_content_type": {
+    "translation": 487,
+    "sentence": 13
+  },
+  "growth": {
+    "2026-11": 500
+  },
+  "by_origin": {
+    "imported": 500
+  },
   "contributed": {
     "by_category": {},
     "by_content_type": {},
