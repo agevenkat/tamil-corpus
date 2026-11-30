@@ -1,0 +1,42 @@
+[
+  {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "eligible": true,
+    "requires_attribution": true,
+    "contributor_selectable": true
+  },
+  {
+    "id": "CC-BY-2.0-FR",
+    "name": "Creative Commons Attribution 2.0 France",
+    "url": "https://creativecommons.org/licenses/by/2.0/fr/",
+    "eligible": true,
+    "requires_attribution": true,
+    "contributor_selectable": false
+  },
+  {
+    "id": "CC-BY-SA-4.0",
+    "name": "Creative Commons Attribution-ShareAlike 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "eligible": true,
+    "requires_attribution": true,
+    "contributor_selectable": true
+  },
+  {
+    "id": "CC0-1.0",
+    "name": "CC0 1.0 Public Domain Dedication",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "eligible": true,
+    "requires_attribution": false,
+    "contributor_selectable": true
+  },
+  {
+    "id": "public-domain",
+    "name": "Public domain (verified)",
+    "url": null,
+    "eligible": true,
+    "requires_attribution": false,
+    "contributor_selectable": true
+  }
+]

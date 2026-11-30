@@ -1,0 +1,122 @@
+[
+  {
+    "id": "chennai",
+    "name": "Chennai Tamil",
+    "name_ta": "சென்னைத் தமிழ்",
+    "country": "IN"
+  },
+  {
+    "id": "madurai",
+    "name": "Madurai Tamil",
+    "name_ta": "மதுரைத் தமிழ்",
+    "country": "IN"
+  },
+  {
+    "id": "kongu",
+    "name": "Kongu Tamil",
+    "name_ta": "கொங்குத் தமிழ்",
+    "country": "IN"
+  },
+  {
+    "id": "tirunelveli",
+    "name": "Tirunelveli Tamil",
+    "name_ta": "நெல்லைத் தமிழ்",
+    "country": "IN"
+  },
+  {
+    "id": "thanjavur",
+    "name": "Thanjavur Tamil",
+    "name_ta": "தஞ்சைத் தமிழ்",
+    "country": "IN"
+  },
+  {
+    "id": "coimbatore",
+    "name": "Coimbatore Tamil",
+    "name_ta": "கோவைத் தமிழ்",
+    "country": "IN"
+  },
+  {
+    "id": "jaffna",
+    "name": "Jaffna Tamil",
+    "name_ta": "யாழ்ப்பாணத் தமிழ்",
+    "country": "LK"
+  },
+  {
+    "id": "batticaloa",
+    "name": "Batticaloa Tamil",
+    "name_ta": "மட்டக்களப்புத் தமிழ்",
+    "country": "LK"
+  },
+  {
+    "id": "malaysian",
+    "name": "Malaysian Tamil",
+    "name_ta": "மலேசியத் தமிழ்",
+    "country": "MY"
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore Tamil",
+    "name_ta": "சிங்கப்பூர்த் தமிழ்",
+    "country": "SG"
+  },
+  {
+    "id": "nanjil",
+    "name": "Nanjil (Kanyakumari) Tamil",
+    "name_ta": "நாஞ்சில் தமிழ்",
+    "country": "IN"
+  },
+  {
+    "id": "puducherry",
+    "name": "Puducherry Tamil",
+    "name_ta": "புதுச்சேரித் தமிழ்",
+    "country": "IN"
+  },
+  {
+    "id": "upcountry",
+    "name": "Malaiyaga (Up-country) Tamil",
+    "name_ta": "மலையகத் தமிழ்",
+    "country": "LK"
+  },
+  {
+    "id": "mauritian",
+    "name": "Mauritian Tamil",
+    "name_ta": "மொரீசியசுத் தமிழ்",
+    "country": "MU"
+  },
+  {
+    "id": "south_african",
+    "name": "South African Tamil",
+    "name_ta": "தென்னாப்பிரிக்கத் தமிழ்",
+    "country": "ZA"
+  },
+  {
+    "id": "myanmar",
+    "name": "Myanmar Tamil",
+    "name_ta": "மியான்மர்த் தமிழ்",
+    "country": "MM"
+  },
+  {
+    "id": "diaspora",
+    "name": "Diaspora Tamil",
+    "name_ta": "புலம்பெயர் தமிழ்",
+    "country": null
+  },
+  {
+    "id": "other",
+    "name": "Other",
+    "name_ta": "பிற",
+    "country": null
+  },
+  {
+    "id": "unknown",
+    "name": "Unknown",
+    "name_ta": "தெரியவில்லை",
+    "country": null
+  },
+  {
+    "id": "unspecified",
+    "name": "Not specified",
+    "name_ta": "குறிப்பிடப்படவில்லை",
+    "country": null
+  }
+]

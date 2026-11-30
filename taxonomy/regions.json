@@ -1,0 +1,104 @@
+[
+  {
+    "id": "tamil_nadu",
+    "name": "Tamil Nadu",
+    "name_ta": "தமிழ்நாடு",
+    "country": "IN"
+  },
+  {
+    "id": "puducherry",
+    "name": "Puducherry",
+    "name_ta": "புதுச்சேரி",
+    "country": "IN"
+  },
+  {
+    "id": "india_other",
+    "name": "India (other states)",
+    "name_ta": "இந்தியா (பிற மாநிலங்கள்)",
+    "country": "IN"
+  },
+  {
+    "id": "northern_sri_lanka",
+    "name": "Northern Sri Lanka",
+    "name_ta": "வட இலங்கை",
+    "country": "LK"
+  },
+  {
+    "id": "eastern_sri_lanka",
+    "name": "Eastern Sri Lanka",
+    "name_ta": "கிழக்கு இலங்கை",
+    "country": "LK"
+  },
+  {
+    "id": "sri_lanka_other",
+    "name": "Sri Lanka (other)",
+    "name_ta": "இலங்கை (பிற)",
+    "country": "LK"
+  },
+  {
+    "id": "malaysia",
+    "name": "Malaysia",
+    "name_ta": "மலேசியா",
+    "country": "MY"
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "name_ta": "சிங்கப்பூர்",
+    "country": "SG"
+  },
+  {
+    "id": "mauritius",
+    "name": "Mauritius",
+    "name_ta": "மொரீசியசு",
+    "country": "MU"
+  },
+  {
+    "id": "south_africa",
+    "name": "South Africa",
+    "name_ta": "தென்னாப்பிரிக்கா",
+    "country": "ZA"
+  },
+  {
+    "id": "myanmar",
+    "name": "Myanmar",
+    "name_ta": "மியான்மர்",
+    "country": "MM"
+  },
+  {
+    "id": "gulf",
+    "name": "Gulf countries",
+    "name_ta": "வளைகுடா நாடுகள்",
+    "country": null
+  },
+  {
+    "id": "united_kingdom",
+    "name": "United Kingdom",
+    "name_ta": "ஐக்கிய இராச்சியம்",
+    "country": "GB"
+  },
+  {
+    "id": "australia_nz",
+    "name": "Australia and New Zealand",
+    "name_ta": "ஆஸ்திரேலியா, நியூசிலாந்து",
+    "country": null
+  },
+  {
+    "id": "europe",
+    "name": "Europe (other)",
+    "name_ta": "ஐரோப்பா (பிற)",
+    "country": null
+  },
+  {
+    "id": "north_america",
+    "name": "North America",
+    "name_ta": "வட அமெரிக்கா",
+    "country": null
+  },
+  {
+    "id": "other",
+    "name": "Other",
+    "name_ta": "பிற",
+    "country": null
+  }
+]

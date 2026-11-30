@@ -1,0 +1,306 @@
+[
+  {
+    "id": "everyday_tamil",
+    "name": "Everyday Tamil",
+    "name_ta": "அன்றாடத் தமிழ்",
+    "group": "language",
+    "partition": "everyday",
+    "description": "Sentences people actually say and write in daily life."
+  },
+  {
+    "id": "spoken_tamil",
+    "name": "Spoken Tamil",
+    "name_ta": "பேச்சுத் தமிழ்",
+    "group": "language",
+    "partition": "everyday",
+    "description": "Tamil as it is spoken, written down as heard."
+  },
+  {
+    "id": "formal_tamil",
+    "name": "Formal Tamil",
+    "name_ta": "செந்தமிழ் நடை",
+    "group": "language",
+    "partition": "everyday",
+    "description": "Standard written Tamil used in news, documents and teaching."
+  },
+  {
+    "id": "literary_tamil",
+    "name": "Literary Tamil",
+    "name_ta": "இலக்கியத் தமிழ்",
+    "group": "language",
+    "partition": "culture",
+    "description": "Original writing in a literary register. No copyrighted texts."
+  },
+  {
+    "id": "colloquial_tamil",
+    "name": "Colloquial Tamil",
+    "name_ta": "வழக்குத் தமிழ்",
+    "group": "language",
+    "partition": "regional",
+    "description": "Informal, everyday usage including regional forms."
+  },
+  {
+    "id": "tanglish",
+    "name": "Tanglish",
+    "name_ta": "தங்கிலீஷ்",
+    "group": "language",
+    "partition": "everyday",
+    "description": "Tamil written in Latin script."
+  },
+  {
+    "id": "tamil_english_mixed",
+    "name": "Tamil-English Mixed",
+    "name_ta": "தமிழ்-ஆங்கிலக் கலப்பு",
+    "group": "language",
+    "partition": "everyday",
+    "description": "Code-mixed Tamil and English, as commonly used."
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "name_ta": "கல்வி",
+    "group": "domain",
+    "partition": "education",
+    "description": "Explanations, lessons and learning material."
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "name_ta": "அறிவியல்",
+    "group": "domain",
+    "partition": "education",
+    "description": "Scientific concepts explained in Tamil."
+  },
+  {
+    "id": "technology",
+    "name": "Technology",
+    "name_ta": "தொழில்நுட்பம்",
+    "group": "domain",
+    "partition": "technology",
+    "description": "Computing, devices, the internet and technical vocabulary."
+  },
+  {
+    "id": "history",
+    "name": "History",
+    "name_ta": "வரலாறு",
+    "group": "domain",
+    "partition": "culture",
+    "description": "Historical facts and narratives."
+  },
+  {
+    "id": "culture",
+    "name": "Culture",
+    "name_ta": "பண்பாடு",
+    "group": "domain",
+    "partition": "culture",
+    "description": "Festivals, customs, arts and traditions."
+  },
+  {
+    "id": "agriculture",
+    "name": "Agriculture",
+    "name_ta": "வேளாண்மை",
+    "group": "domain",
+    "partition": "education",
+    "description": "Farming, crops, seasons and rural life."
+  },
+  {
+    "id": "business",
+    "name": "Business",
+    "name_ta": "வணிகம்",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Commerce, shops, money and work."
+  },
+  {
+    "id": "healthcare_education",
+    "name": "Healthcare Education",
+    "name_ta": "சுகாதாரக் கல்வி",
+    "group": "domain",
+    "partition": "education",
+    "description": "General health awareness. Not medical advice."
+  },
+  {
+    "id": "geography",
+    "name": "Geography",
+    "name_ta": "புவியியல்",
+    "group": "domain",
+    "partition": "education",
+    "description": "Places, landscapes, climate and maps."
+  },
+  {
+    "id": "literature",
+    "name": "Literature",
+    "name_ta": "இலக்கியம்",
+    "group": "domain",
+    "partition": "culture",
+    "description": "Writing about literature, authors and forms."
+  },
+  {
+    "id": "food",
+    "name": "Food",
+    "name_ta": "உணவு",
+    "group": "domain",
+    "partition": "culture",
+    "description": "Cooking, dishes, ingredients and meals."
+  },
+  {
+    "id": "government",
+    "name": "Government",
+    "name_ta": "அரசு",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Public services, civic life and administration."
+  },
+  {
+    "id": "environment",
+    "name": "Environment",
+    "name_ta": "சுற்றுச்சூழல்",
+    "group": "domain",
+    "partition": "education",
+    "description": "Nature, weather, conservation and climate."
+  },
+  {
+    "id": "travel",
+    "name": "Travel",
+    "name_ta": "பயணம்",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Directions, transport and journeys."
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "name_ta": "விளையாட்டு",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Games, players and matches."
+  },
+  {
+    "id": "entertainment",
+    "name": "Entertainment",
+    "name_ta": "பொழுதுபோக்கு",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Films, music and leisure. Original text only."
+  },
+  {
+    "id": "family",
+    "name": "Family",
+    "name_ta": "குடும்பம்",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Relationships, home life and kinship terms."
+  },
+  {
+    "id": "mathematics",
+    "name": "Mathematics",
+    "name_ta": "கணிதம்",
+    "group": "domain",
+    "partition": "education",
+    "description": "Numbers, measurement, geometry and mathematical terms."
+  },
+  {
+    "id": "law",
+    "name": "Law",
+    "name_ta": "சட்டம்",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Legal terms, rights and procedures, explained plainly. Not legal advice."
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "name_ta": "நிதி",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Money, banking, savings, tax and insurance."
+  },
+  {
+    "id": "employment",
+    "name": "Work and employment",
+    "name_ta": "வேலைவாய்ப்பு",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "Jobs, workplaces, interviews and careers."
+  },
+  {
+    "id": "media",
+    "name": "Media and journalism",
+    "name_ta": "ஊடகம்",
+    "group": "domain",
+    "partition": "everyday",
+    "description": "News, broadcasting and media vocabulary. Original text only."
+  },
+  {
+    "id": "music",
+    "name": "Music",
+    "name_ta": "இசை",
+    "group": "domain",
+    "partition": "culture",
+    "description": "Musical forms, instruments and terms. No song lyrics."
+  },
+  {
+    "id": "arts",
+    "name": "Arts and crafts",
+    "name_ta": "கலைகள்",
+    "group": "domain",
+    "partition": "culture",
+    "description": "Dance, visual arts, crafts and performance traditions."
+  },
+  {
+    "id": "religion_philosophy",
+    "name": "Religion and philosophy",
+    "name_ta": "சமயமும் மெய்யியலும்",
+    "group": "domain",
+    "partition": "culture",
+    "description": "Beliefs, practices and ideas, described respectfully and neutrally."
+  },
+  {
+    "id": "proverbs",
+    "name": "Proverbs and sayings",
+    "name_ta": "பழமொழிகள்",
+    "group": "language",
+    "partition": "culture",
+    "description": "Traditional proverbs and everyday sayings, with their meaning."
+  },
+  {
+    "id": "vocabulary",
+    "name": "Vocabulary",
+    "name_ta": "சொற்களஞ்சியம்",
+    "group": "form",
+    "partition": "vocabulary",
+    "description": "Words with meanings, usage and examples."
+  },
+  {
+    "id": "grammar",
+    "name": "Grammar",
+    "name_ta": "இலக்கணம்",
+    "group": "form",
+    "partition": "grammar",
+    "description": "Grammar rules with worked examples."
+  },
+  {
+    "id": "translation",
+    "name": "Translation",
+    "name_ta": "மொழிபெயர்ப்பு",
+    "group": "form",
+    "partition": "translations",
+    "description": "Tamil paired with an English translation."
+  },
+  {
+    "id": "conversation",
+    "name": "Conversation",
+    "name_ta": "உரையாடல்",
+    "group": "form",
+    "partition": "conversations",
+    "description": "Multi-turn dialogues between speakers."
+  },
+  {
+    "id": "qa",
+    "name": "Q&A",
+    "name_ta": "கேள்வி-பதில்",
+    "group": "form",
+    "partition": "qa",
+    "description": "A question and its answer."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-11-30T16:35:19.610Z",
+  "dataset_version": null,
+  "sample": false,
+  "totals": {
+    "records": 0,
+    "tamil_words": 0,
+    "tamil_sentences": 0,
+    "translations": 0,
+    "conversations": 0,
+    "stories": 0,
+    "qa": 0,
+    "categories_covered": 0,
+    "dialects_covered": 0,
+    "regions_covered": 0
+  },
+  "by_category": {},
+  "by_dialect": {},
+  "by_region": {},
+  "by_script": {},
+  "by_register": {},
+  "by_content_type": {},
+  "growth": {},
+  "by_origin": {},
+  "contributed": {
+    "by_category": {},
+    "by_content_type": {},
+    "with_region": 0
+  }
+}
